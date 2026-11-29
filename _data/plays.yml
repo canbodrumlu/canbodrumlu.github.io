@@ -171,3 +171,9 @@
   theatre: "UW Drama"
   poster: /assets/images/plays/phedre.jpg
   comment: Every time I see a tragedy, I remember why I hate them.
+
+- title: "The Flight Before X-mas"
+  date: 2026-11-22
+  theatre: "Seattle Public Theatre"
+  poster: /assets/images/plays/flight.webp
+  comment:
